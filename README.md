@@ -1,5 +1,5 @@
 <a href="https://lito.bio"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/573pn01v01k/573pn01v01k/main/assets/cover-dark.svg">
   <img alt="Pavel Litovchenko. I build financial products." src="assets/cover.svg" width="100%">
 </picture></a>
 
