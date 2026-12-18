@@ -5,7 +5,7 @@
 
 I lead teams, choose which markets to enter and set pricing. I also design interfaces and write code. I have worked in fintech and crypto since 2020.
 
-[Website](https://lito.bio) · [CV](https://lito.bio/assets/Pavel_Litovchenko_CV_Dubai.pdf) · [LinkedIn](https://www.linkedin.com/in/litovchenkop) · [X](https://x.com/dcanerate) · [Telegram](https://t.me/cvvcvc) · [Email](mailto:0xsmoky.eth@gmail.com)
+[Website](https://lito.bio) · [CV](https://lito.bio/assets/Pavel_Litovchenko_CV_Dubai.pdf) · [LinkedIn](https://www.linkedin.com/in/litovchenkop) · [X](https://x.com/_l1t0) · [Telegram](https://t.me/cvvcvc) · [Email](mailto:0xsmoky.eth@gmail.com)
 
 ## Work
 
