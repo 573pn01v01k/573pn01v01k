@@ -18,6 +18,4 @@ I lead teams, choose which markets to enter and set pricing. I also design inter
 
 ## Code
 
-**[Trading agent for BNB Chain](https://github.com/573pn01v01k/bnbhack-trading-agent)** trades from its own wallet under fixed risk limits. The first backtest promised 20%. The README explains why that number was wrong and what was left at real trading costs.
-
 **[lito.bio](https://github.com/573pn01v01k/573pn01v01k.github.io)** is my site, with a halftone portrait and Conway's Game of Life running around it.
